@@ -1,0 +1,12 @@
+{
+  "device_id": 1,
+  "axis_max": 32768,
+  "max_degrees": 30.0,
+  "sensitivity": {
+    "aileron": 50,
+    "elevator": 50,
+    "rudder": 50
+  },
+  "toggle_vk": 120,
+  "toggle_label": "F8"
+}
